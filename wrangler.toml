@@ -1,0 +1,9 @@
+name = "kafi-mail-api"
+main = "workers.js"
+compatibility_date = "2026-12-11"
+
+[vars]
+# Set this to the exact origin where the dashboard is hosted.
+# ALLOWED_ORIGIN = "https://mail.example.com"
+# Comma-separated sender allowlist.
+# ALLOWED_SENDERS = "send@kafi.dev.bd,reply@kafi.dev.bd"
